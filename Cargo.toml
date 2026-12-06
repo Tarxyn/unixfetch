@@ -1,0 +1,16 @@
+[package]
+name = "unixfetch"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A portable, dependency-free system information tool for Linux"
+license = "MIT"
+repository = "https://github.com/Tarxyn/unixfetch"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
